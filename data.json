@@ -8,6 +8,10 @@
         "title": "Numbers",
         "words": [
           [
+            "número cardinal",
+            "cardinal number"
+          ],
+          [
             "cero",
             "zero"
           ],
@@ -350,6 +354,10 @@
         "title": "Ordinal numbers",
         "words": [
           [
+            "número ordinal",
+            "ordinal number"
+          ],
+          [
             "primero",
             "first"
           ],
@@ -491,6 +499,10 @@
         "id": "c1s3",
         "title": "Days of the week",
         "words": [
+          [
+            "día de la semana",
+            "day of the week"
+          ],
           [
             "lunes",
             "Monday"
@@ -635,6 +647,10 @@
         "id": "c1s5",
         "title": "Seasons",
         "words": [
+          [
+            "estación del año",
+            "season of the year"
+          ],
           [
             "primavera",
             "spring"
@@ -843,6 +859,10 @@
         "id": "c1s7",
         "title": "Time",
         "words": [
+          [
+            "tiempo",
+            "time"
+          ],
           [
             "segundo",
             "second"
@@ -2598,6 +2618,14 @@
         "title": "Greetings and farewells",
         "words": [
           [
+            "saludo",
+            "greeting"
+          ],
+          [
+            "despedida",
+            "farewell"
+          ],
+          [
             "hola",
             "hello"
           ],
@@ -2871,6 +2899,14 @@
         "id": "c1s13",
         "title": "Common expressions",
         "words": [
+          [
+            "expresión",
+            "expression"
+          ],
+          [
+            "frase",
+            "phrase"
+          ],
           [
             "por favor",
             "please"
@@ -3726,6 +3762,14 @@
         "title": "Question words",
         "words": [
           [
+            "pregunta",
+            "question"
+          ],
+          [
+            "respuesta",
+            "answer"
+          ],
+          [
             "qué",
             "what"
           ],
@@ -3938,6 +3982,14 @@
         "title": "Family members",
         "words": [
           [
+            "persona",
+            "person"
+          ],
+          [
+            "familiar",
+            "family member"
+          ],
+          [
             "madre",
             "mother"
           ],
@@ -4004,6 +4056,30 @@
           [
             "hijos",
             "children"
+          ],
+          [
+            "padrastro",
+            "stepfather"
+          ],
+          [
+            "madrastra",
+            "stepmother"
+          ],
+          [
+            "hermanastro",
+            "stepbrother"
+          ],
+          [
+            "hermanastra",
+            "stepsister"
+          ],
+          [
+            "hijastro",
+            "stepson"
+          ],
+          [
+            "hijastra",
+            "stepdaughter"
           ]
         ]
       },
@@ -4011,6 +4087,10 @@
         "id": "c2s2",
         "title": "Extended family",
         "words": [
+          [
+            "parentesco",
+            "kinship"
+          ],
           [
             "bisabuelo",
             "great-grandfather"
@@ -4066,6 +4146,30 @@
           [
             "pariente",
             "relative"
+          ],
+          [
+            "tío",
+            "uncle"
+          ],
+          [
+            "tía",
+            "aunt"
+          ],
+          [
+            "primo",
+            "male cousin"
+          ],
+          [
+            "prima",
+            "female cousin"
+          ],
+          [
+            "sobrino",
+            "nephew"
+          ],
+          [
+            "sobrina",
+            "niece"
           ]
         ]
       },
@@ -4104,6 +4208,22 @@
           [
             "confidente",
             "confidant"
+          ],
+          [
+            "vecino",
+            "neighbor (male)"
+          ],
+          [
+            "vecina",
+            "neighbor (female)"
+          ],
+          [
+            "compañero de piso",
+            "roommate"
+          ],
+          [
+            "compañero de cuarto",
+            "roommate"
           ]
         ]
       },
@@ -4111,6 +4231,14 @@
         "id": "c2s4",
         "title": "Romantic relationships",
         "words": [
+          [
+            "relación",
+            "relationship"
+          ],
+          [
+            "relación amorosa",
+            "romantic relationship"
+          ],
           [
             "pareja",
             "partner"
@@ -4208,6 +4336,14 @@
         "title": "Physical appearance",
         "words": [
           [
+            "apariencia física",
+            "physical appearance"
+          ],
+          [
+            "aspecto",
+            "appearance"
+          ],
+          [
             "guapo",
             "handsome"
           ],
@@ -4250,6 +4386,18 @@
           [
             "arruga",
             "wrinkle"
+          ],
+          [
+            "barba",
+            "beard"
+          ],
+          [
+            "bigote",
+            "mustache"
+          ],
+          [
+            "atractivo",
+            "attractive"
           ]
         ]
       },
@@ -4257,6 +4405,18 @@
         "id": "c2s7",
         "title": "Personality traits",
         "words": [
+          [
+            "personalidad",
+            "personality"
+          ],
+          [
+            "carácter",
+            "character"
+          ],
+          [
+            "rasgo",
+            "trait"
+          ],
           [
             "amable",
             "kind"
@@ -4304,6 +4464,30 @@
           [
             "curioso",
             "curious"
+          ],
+          [
+            "alegre",
+            "cheerful"
+          ],
+          [
+            "serio",
+            "serious"
+          ],
+          [
+            "divertido",
+            "funny / fun"
+          ],
+          [
+            "perezoso",
+            "lazy"
+          ],
+          [
+            "trabajador",
+            "hardworking"
+          ],
+          [
+            "cariñoso",
+            "affectionate"
           ]
         ]
       },
@@ -4311,6 +4495,14 @@
         "id": "c2s8",
         "title": "Emotions and feelings",
         "words": [
+          [
+            "emoción",
+            "emotion"
+          ],
+          [
+            "sentimiento",
+            "feeling"
+          ],
           [
             "alegría",
             "joy"
@@ -4362,6 +4554,26 @@
           [
             "soledad",
             "loneliness"
+          ],
+          [
+            "felicidad",
+            "happiness"
+          ],
+          [
+            "sorpresa",
+            "surprise"
+          ],
+          [
+            "preocupación",
+            "worry"
+          ],
+          [
+            "frustración",
+            "frustration"
+          ],
+          [
+            "cariño",
+            "affection"
           ]
         ]
       },
@@ -4369,6 +4581,14 @@
         "id": "c2s9",
         "title": "Social interactions",
         "words": [
+          [
+            "interacción social",
+            "social interaction"
+          ],
+          [
+            "relación social",
+            "social relationship"
+          ],
           [
             "conversación",
             "conversation"
@@ -4415,6 +4635,10 @@
         "id": "c2s10",
         "title": "Nationalities",
         "words": [
+          [
+            "nacionalidad",
+            "nationality"
+          ],
           [
             "estadounidense",
             "American"
@@ -4465,6 +4689,10 @@
         "id": "c2s11",
         "title": "Languages",
         "words": [
+          [
+            "lengua",
+            "language"
+          ],
           [
             "español",
             "Spanish"
@@ -4520,6 +4748,18 @@
         "title": "Professions",
         "words": [
           [
+            "profesión",
+            "profession"
+          ],
+          [
+            "oficio",
+            "trade"
+          ],
+          [
+            "ocupación",
+            "occupation"
+          ],
+          [
             "médico",
             "doctor"
           ],
@@ -4570,6 +4810,30 @@
           [
             "dentista",
             "dentist"
+          ],
+          [
+            "profesor",
+            "teacher / professor"
+          ],
+          [
+            "conductor",
+            "driver"
+          ],
+          [
+            "dependiente",
+            "shop assistant"
+          ],
+          [
+            "camarero",
+            "waiter"
+          ],
+          [
+            "fontanero",
+            "plumber"
+          ],
+          [
+            "policía",
+            "police officer"
           ]
         ]
       },
@@ -4577,6 +4841,14 @@
         "id": "c2s13",
         "title": "Stages of life",
         "words": [
+          [
+            "vida",
+            "life"
+          ],
+          [
+            "etapa de la vida",
+            "stage of life"
+          ],
           [
             "bebé",
             "baby"
@@ -4629,6 +4901,18 @@
         "id": "c3s1",
         "title": "Body parts",
         "words": [
+          [
+            "cuerpo",
+            "body"
+          ],
+          [
+            "parte del cuerpo",
+            "body part"
+          ],
+          [
+            "anatomía",
+            "anatomy"
+          ],
           [
             "cabeza",
             "head"
@@ -4708,6 +4992,58 @@
           [
             "piel",
             "skin"
+          ],
+          [
+            "uña",
+            "nail"
+          ],
+          [
+            "hueso",
+            "bone"
+          ],
+          [
+            "músculo",
+            "muscle"
+          ],
+          [
+            "garganta",
+            "throat"
+          ],
+          [
+            "ombligo",
+            "navel"
+          ],
+          [
+            "sangre",
+            "blood"
+          ],
+          [
+            "abdomen",
+            "abdomen"
+          ],
+          [
+            "barriga",
+            "belly"
+          ],
+          [
+            "axila",
+            "armpit"
+          ],
+          [
+            "puño",
+            "fist"
+          ],
+          [
+            "palma",
+            "palm"
+          ],
+          [
+            "articulación",
+            "joint"
+          ],
+          [
+            "dedo del pie",
+            "toe"
           ]
         ]
       },
@@ -4715,6 +5051,14 @@
         "id": "c3s2",
         "title": "Facial features",
         "words": [
+          [
+            "rostro",
+            "face"
+          ],
+          [
+            "rasgo facial",
+            "facial feature"
+          ],
           [
             "cara",
             "face"
@@ -4770,6 +5114,26 @@
           [
             "oreja",
             "ear"
+          ],
+          [
+            "diente",
+            "tooth"
+          ],
+          [
+            "lengua",
+            "tongue"
+          ],
+          [
+            "barba",
+            "beard"
+          ],
+          [
+            "bigote",
+            "mustache"
+          ],
+          [
+            "pelo",
+            "hair"
           ]
         ]
       },
@@ -4777,6 +5141,14 @@
         "id": "c3s3",
         "title": "Internal organs",
         "words": [
+          [
+            "órgano",
+            "organ"
+          ],
+          [
+            "órgano interno",
+            "internal organ"
+          ],
           [
             "corazón",
             "heart"
@@ -4816,6 +5188,18 @@
           [
             "vejiga",
             "bladder"
+          ],
+          [
+            "vesícula biliar",
+            "gallbladder"
+          ],
+          [
+            "apéndice",
+            "appendix"
+          ],
+          [
+            "útero",
+            "uterus"
           ]
         ]
       },
@@ -4823,6 +5207,10 @@
         "id": "c3s4",
         "title": "Senses",
         "words": [
+          [
+            "sentido",
+            "sense"
+          ],
           [
             "vista",
             "sight"
@@ -4853,6 +5241,18 @@
         "id": "c3s5",
         "title": "Illnesses",
         "words": [
+          [
+            "salud",
+            "health"
+          ],
+          [
+            "enfermedad",
+            "illness"
+          ],
+          [
+            "enfermo",
+            "sick"
+          ],
           [
             "gripe",
             "flu"
@@ -4900,6 +5300,14 @@
         "title": "Symptoms",
         "words": [
           [
+            "síntoma",
+            "symptom"
+          ],
+          [
+            "malestar",
+            "discomfort"
+          ],
+          [
             "fiebre",
             "fever"
           ],
@@ -4938,6 +5346,30 @@
           [
             "diarrea",
             "diarrhea"
+          ],
+          [
+            "dolor de cabeza",
+            "headache"
+          ],
+          [
+            "dolor de garganta",
+            "sore throat"
+          ],
+          [
+            "congestión",
+            "congestion"
+          ],
+          [
+            "estornudo",
+            "sneeze"
+          ],
+          [
+            "estreñimiento",
+            "constipation"
+          ],
+          [
+            "escalofrío",
+            "chills"
           ]
         ]
       },
@@ -4984,6 +5416,18 @@
         "title": "Medical treatments",
         "words": [
           [
+            "tratamiento",
+            "treatment"
+          ],
+          [
+            "atención médica",
+            "medical care"
+          ],
+          [
+            "consulta médica",
+            "medical appointment"
+          ],
+          [
             "cirugía",
             "surgery"
           ],
@@ -5014,6 +5458,26 @@
           [
             "trasplante",
             "transplant"
+          ],
+          [
+            "cita médica",
+            "medical appointment"
+          ],
+          [
+            "diagnóstico",
+            "diagnosis"
+          ],
+          [
+            "análisis de sangre",
+            "blood test"
+          ],
+          [
+            "radiografía",
+            "X-ray"
+          ],
+          [
+            "primeros auxilios",
+            "first aid"
           ]
         ]
       },
@@ -5021,6 +5485,10 @@
         "id": "c3s9",
         "title": "Medications",
         "words": [
+          [
+            "medicina",
+            "medicine"
+          ],
           [
             "medicamento",
             "medication"
@@ -5064,6 +5532,10 @@
         "title": "Mental health",
         "words": [
           [
+            "salud mental",
+            "mental health"
+          ],
+          [
             "depresión",
             "depression"
           ],
@@ -5102,6 +5574,14 @@
         "title": "Personal hygiene",
         "words": [
           [
+            "higiene",
+            "hygiene"
+          ],
+          [
+            "aseo personal",
+            "personal hygiene"
+          ],
+          [
             "jabón",
             "soap"
           ],
@@ -5132,6 +5612,22 @@
           [
             "ducha",
             "shower"
+          ],
+          [
+            "papel higiénico",
+            "toilet paper"
+          ],
+          [
+            "maquinilla de afeitar",
+            "razor"
+          ],
+          [
+            "peine",
+            "comb"
+          ],
+          [
+            "cepillo",
+            "brush"
           ]
         ]
       },
@@ -5139,6 +5635,14 @@
         "id": "c3s12",
         "title": "Fitness and exercise",
         "words": [
+          [
+            "actividad física",
+            "physical activity"
+          ],
+          [
+            "forma física",
+            "physical fitness"
+          ],
           [
             "ejercicio",
             "exercise"
@@ -5174,6 +5678,26 @@
           [
             "fuerza",
             "strength"
+          ],
+          [
+            "calentamiento",
+            "warm-up"
+          ],
+          [
+            "repetición",
+            "repetition"
+          ],
+          [
+            "serie",
+            "set"
+          ],
+          [
+            "descanso",
+            "rest"
+          ],
+          [
+            "abdominales",
+            "abdominal exercises"
           ]
         ]
       }
@@ -5187,6 +5711,10 @@
         "id": "c4s1",
         "title": "Fruits",
         "words": [
+          [
+            "fruta",
+            "fruit"
+          ],
           [
             "manzana",
             "apple"
@@ -5262,6 +5790,30 @@
           [
             "granada",
             "pomegranate"
+          ],
+          [
+            "aguacate",
+            "avocado"
+          ],
+          [
+            "palta",
+            "avocado (parts of South America)"
+          ],
+          [
+            "frutilla",
+            "strawberry (parts of South America)"
+          ],
+          [
+            "mora",
+            "blackberry"
+          ],
+          [
+            "mandarina",
+            "mandarin orange"
+          ],
+          [
+            "lima",
+            "lime"
           ]
         ]
       },
@@ -5269,6 +5821,18 @@
         "id": "c4s2",
         "title": "Vegetables",
         "words": [
+          [
+            "verdura",
+            "vegetable"
+          ],
+          [
+            "vegetal",
+            "vegetable"
+          ],
+          [
+            "hortaliza",
+            "vegetable (garden crop)"
+          ],
           [
             "zanahoria",
             "carrot"
@@ -5332,6 +5896,38 @@
           [
             "repollo",
             "cabbage"
+          ],
+          [
+            "champiñón",
+            "mushroom"
+          ],
+          [
+            "seta",
+            "mushroom"
+          ],
+          [
+            "espárrago",
+            "asparagus"
+          ],
+          [
+            "alcachofa",
+            "artichoke"
+          ],
+          [
+            "remolacha",
+            "beet"
+          ],
+          [
+            "col rizada",
+            "kale"
+          ],
+          [
+            "puerro",
+            "leek"
+          ],
+          [
+            "rábano",
+            "radish"
           ]
         ]
       },
@@ -5339,6 +5935,10 @@
         "id": "c4s3",
         "title": "Meat and poultry",
         "words": [
+          [
+            "ave de corral",
+            "poultry"
+          ],
           [
             "carne",
             "meat"
@@ -5385,6 +5985,10 @@
         "id": "c4s4",
         "title": "Fish and seafood",
         "words": [
+          [
+            "marisco",
+            "seafood (shellfish)"
+          ],
           [
             "pescado",
             "fish"
@@ -5440,6 +6044,14 @@
         "title": "Dairy products",
         "words": [
           [
+            "lácteo",
+            "dairy product"
+          ],
+          [
+            "producto lácteo",
+            "dairy product"
+          ],
+          [
             "leche",
             "milk"
           ],
@@ -5473,6 +6085,18 @@
         "id": "c4s6",
         "title": "Grains and carbohydrates",
         "words": [
+          [
+            "cereal",
+            "grain / cereal"
+          ],
+          [
+            "carbohidrato",
+            "carbohydrate"
+          ],
+          [
+            "grano",
+            "grain"
+          ],
           [
             "arroz",
             "rice"
@@ -5512,6 +6136,18 @@
           [
             "quinoa",
             "quinoa"
+          ],
+          [
+            "cereales",
+            "cereal"
+          ],
+          [
+            "fideos",
+            "noodles"
+          ],
+          [
+            "cuscús",
+            "couscous"
           ]
         ]
       },
@@ -5519,6 +6155,18 @@
         "id": "c4s7",
         "title": "Herbs and spices",
         "words": [
+          [
+            "hierba",
+            "herb"
+          ],
+          [
+            "especia",
+            "spice"
+          ],
+          [
+            "condimento",
+            "seasoning"
+          ],
           [
             "sal",
             "salt"
@@ -5578,6 +6226,10 @@
         "title": "Condiments",
         "words": [
           [
+            "condimento",
+            "condiment"
+          ],
+          [
             "mostaza",
             "mustard"
           ],
@@ -5612,6 +6264,18 @@
         "title": "Snacks",
         "words": [
           [
+            "refrigerio",
+            "snack"
+          ],
+          [
+            "tentempié",
+            "snack"
+          ],
+          [
+            "bocadillo",
+            "snack / sandwich (Spain)"
+          ],
+          [
             "galleta",
             "cookie"
           ],
@@ -5638,6 +6302,18 @@
           [
             "merienda",
             "snack"
+          ],
+          [
+            "avellana",
+            "hazelnut"
+          ],
+          [
+            "anacardo",
+            "cashew"
+          ],
+          [
+            "pistacho",
+            "pistachio"
           ]
         ]
       },
@@ -5645,6 +6321,10 @@
         "id": "c4s10",
         "title": "Desserts",
         "words": [
+          [
+            "postre",
+            "dessert"
+          ],
           [
             "pastel",
             "cake"
@@ -5684,6 +6364,10 @@
         "title": "Beverages",
         "words": [
           [
+            "bebida",
+            "beverage"
+          ],
+          [
             "agua",
             "water"
           ],
@@ -5710,6 +6394,22 @@
           [
             "limonada",
             "lemonade"
+          ],
+          [
+            "agua con gas",
+            "sparkling water"
+          ],
+          [
+            "agua sin gas",
+            "still water"
+          ],
+          [
+            "leche de almendras",
+            "almond milk"
+          ],
+          [
+            "leche de avena",
+            "oat milk"
           ]
         ]
       },
@@ -5717,6 +6417,14 @@
         "id": "c4s12",
         "title": "Alcoholic beverages",
         "words": [
+          [
+            "alcohol",
+            "alcohol"
+          ],
+          [
+            "bebida alcohólica",
+            "alcoholic drink"
+          ],
           [
             "cerveza",
             "beer"
@@ -5756,6 +6464,10 @@
         "title": "Meals",
         "words": [
           [
+            "alimento",
+            "food"
+          ],
+          [
             "desayuno",
             "breakfast"
           ],
@@ -5790,6 +6502,14 @@
         "title": "Ingredients",
         "words": [
           [
+            "ingrediente",
+            "ingredient"
+          ],
+          [
+            "receta",
+            "recipe"
+          ],
+          [
             "azúcar",
             "sugar"
           ],
@@ -5820,6 +6540,22 @@
           [
             "relleno",
             "filling"
+          ],
+          [
+            "miel",
+            "honey"
+          ],
+          [
+            "bicarbonato de sodio",
+            "baking soda"
+          ],
+          [
+            "polvo de hornear",
+            "baking powder"
+          ],
+          [
+            "extracto de vainilla",
+            "vanilla extract"
           ]
         ]
       },
@@ -5827,6 +6563,14 @@
         "id": "c4s15",
         "title": "Cooking methods",
         "words": [
+          [
+            "cocción",
+            "cooking"
+          ],
+          [
+            "método de cocción",
+            "cooking method"
+          ],
           [
             "frito",
             "fried"
@@ -5858,6 +6602,10 @@
           [
             "guisado",
             "stewed"
+          ],
+          [
+            "al horno",
+            "baked / oven-cooked"
           ]
         ]
       },
@@ -5865,6 +6613,14 @@
         "id": "c4s16",
         "title": "Kitchen utensils",
         "words": [
+          [
+            "utensilio de cocina",
+            "kitchen utensil"
+          ],
+          [
+            "cubierto",
+            "cutlery"
+          ],
           [
             "cuchillo",
             "knife"
@@ -5904,6 +6660,30 @@
           [
             "batidora",
             "mixer"
+          ],
+          [
+            "taza",
+            "cup"
+          ],
+          [
+            "cucharón",
+            "ladle"
+          ],
+          [
+            "espátula",
+            "spatula"
+          ],
+          [
+            "rallador",
+            "grater"
+          ],
+          [
+            "bandeja",
+            "tray"
+          ],
+          [
+            "recipiente",
+            "container"
           ]
         ]
       },
@@ -5911,6 +6691,14 @@
         "id": "c4s17",
         "title": "Restaurant terminology",
         "words": [
+          [
+            "restaurante",
+            "restaurant"
+          ],
+          [
+            "camarero",
+            "waiter (Spain)"
+          ],
           [
             "menú",
             "menu"
@@ -5942,6 +6730,42 @@
           [
             "plato principal",
             "main course"
+          ],
+          [
+            "para llevar",
+            "to go"
+          ],
+          [
+            "entrada",
+            "starter"
+          ],
+          [
+            "plato",
+            "dish"
+          ],
+          [
+            "alergia alimentaria",
+            "food allergy"
+          ],
+          [
+            "sin lácteos",
+            "dairy-free"
+          ],
+          [
+            "sin gluten",
+            "gluten-free"
+          ],
+          [
+            "vegetariano",
+            "vegetarian"
+          ],
+          [
+            "vegano",
+            "vegan"
+          ],
+          [
+            "producto sin lácteos",
+            "dairy-free product"
           ]
         ]
       },
@@ -5949,6 +6773,14 @@
         "id": "c4s18",
         "title": "Flavors and textures",
         "words": [
+          [
+            "sabor",
+            "flavor"
+          ],
+          [
+            "textura",
+            "texture"
+          ],
           [
             "dulce",
             "sweet"
@@ -5990,6 +6822,200 @@
             "dry"
           ]
         ]
+      },
+      {
+        "id": "c4s19",
+        "title": "Legumes and plant proteins",
+        "words": [
+          [
+            "legumbre",
+            "legume"
+          ],
+          [
+            "proteína vegetal",
+            "plant protein"
+          ],
+          [
+            "frijol",
+            "bean"
+          ],
+          [
+            "frijoles",
+            "beans"
+          ],
+          [
+            "habichuelas",
+            "beans (Caribbean)"
+          ],
+          [
+            "judías",
+            "beans (Spain)"
+          ],
+          [
+            "lenteja",
+            "lentil"
+          ],
+          [
+            "garbanzo",
+            "chickpea"
+          ],
+          [
+            "guisante",
+            "pea"
+          ],
+          [
+            "arveja",
+            "pea (Latin America)"
+          ],
+          [
+            "haba",
+            "broad bean"
+          ],
+          [
+            "soja",
+            "soy"
+          ],
+          [
+            "tofu",
+            "tofu"
+          ],
+          [
+            "tempeh",
+            "tempeh"
+          ]
+        ]
+      },
+      {
+        "id": "c4s20",
+        "title": "Prepared dishes",
+        "words": [
+          [
+            "plato",
+            "dish"
+          ],
+          [
+            "plato preparado",
+            "prepared dish"
+          ],
+          [
+            "sopa",
+            "soup"
+          ],
+          [
+            "ensalada",
+            "salad"
+          ],
+          [
+            "tortilla",
+            "omelet / flatbread"
+          ],
+          [
+            "sándwich",
+            "sandwich"
+          ],
+          [
+            "tostada",
+            "toast"
+          ],
+          [
+            "guiso",
+            "stew"
+          ],
+          [
+            "puré",
+            "purée"
+          ],
+          [
+            "pasta",
+            "pasta"
+          ],
+          [
+            "arroz con verduras",
+            "rice with vegetables"
+          ]
+        ]
+      },
+      {
+        "id": "c4s21",
+        "title": "Cooking actions",
+        "words": [
+          [
+            "cocinar",
+            "to cook"
+          ],
+          [
+            "pelar",
+            "to peel"
+          ],
+          [
+            "picar",
+            "to chop"
+          ],
+          [
+            "cortar",
+            "to cut"
+          ],
+          [
+            "mezclar",
+            "to mix"
+          ],
+          [
+            "añadir",
+            "to add"
+          ],
+          [
+            "hervir",
+            "to boil"
+          ],
+          [
+            "probar",
+            "to taste / try"
+          ],
+          [
+            "batir",
+            "to beat / whisk"
+          ],
+          [
+            "hornear",
+            "to bake"
+          ],
+          [
+            "asar",
+            "to roast / grill"
+          ],
+          [
+            "saltear",
+            "to sauté"
+          ],
+          [
+            "freír",
+            "to fry"
+          ],
+          [
+            "cocer",
+            "to cook / boil"
+          ],
+          [
+            "sazonar",
+            "to season"
+          ],
+          [
+            "escurrir",
+            "to drain"
+          ],
+          [
+            "rallar",
+            "to grate"
+          ],
+          [
+            "medir",
+            "to measure"
+          ],
+          [
+            "servir",
+            "to serve"
+          ]
+        ]
       }
     ]
   },
@@ -6001,6 +7027,14 @@
         "id": "c5s1",
         "title": "Domestic animals",
         "words": [
+          [
+            "animal",
+            "animal"
+          ],
+          [
+            "animal doméstico",
+            "domestic animal"
+          ],
           [
             "gato",
             "cat"
@@ -6035,6 +7069,14 @@
         "id": "c5s2",
         "title": "Farm animals",
         "words": [
+          [
+            "granja",
+            "farm"
+          ],
+          [
+            "animal de granja",
+            "farm animal"
+          ],
           [
             "vaca",
             "cow"
@@ -6081,6 +7123,14 @@
         "id": "c5s3",
         "title": "Wild animals",
         "words": [
+          [
+            "animal salvaje",
+            "wild animal"
+          ],
+          [
+            "fauna",
+            "fauna / wildlife"
+          ],
           [
             "león",
             "lion"
@@ -6136,6 +7186,14 @@
         "title": "Marine animals",
         "words": [
           [
+            "animal marino",
+            "marine animal"
+          ],
+          [
+            "pez",
+            "fish (living animal)"
+          ],
+          [
             "ballena",
             "whale"
           ],
@@ -6162,6 +7220,18 @@
           [
             "caballito de mar",
             "seahorse"
+          ],
+          [
+            "pulpo",
+            "octopus"
+          ],
+          [
+            "cangrejo",
+            "crab"
+          ],
+          [
+            "tortuga marina",
+            "sea turtle"
           ]
         ]
       },
@@ -6169,6 +7239,14 @@
         "id": "c5s5",
         "title": "Birds",
         "words": [
+          [
+            "ave",
+            "bird"
+          ],
+          [
+            "pájaro",
+            "bird"
+          ],
           [
             "águila",
             "eagle"
@@ -6212,6 +7290,14 @@
         "title": "Insects",
         "words": [
           [
+            "insecto",
+            "insect"
+          ],
+          [
+            "bicho",
+            "bug"
+          ],
+          [
             "hormiga",
             "ant"
           ],
@@ -6250,6 +7336,10 @@
           [
             "libélula",
             "dragonfly"
+          ],
+          [
+            "mosca de la fruta",
+            "fruit fly"
           ]
         ]
       },
@@ -6257,6 +7347,10 @@
         "id": "c5s7",
         "title": "Reptiles",
         "words": [
+          [
+            "reptil",
+            "reptile"
+          ],
           [
             "serpiente",
             "snake"
@@ -6287,6 +7381,10 @@
         "id": "c5s8",
         "title": "Plants",
         "words": [
+          [
+            "vegetación",
+            "vegetation"
+          ],
           [
             "planta",
             "plant"
@@ -6333,6 +7431,10 @@
         "id": "c5s9",
         "title": "Flowers",
         "words": [
+          [
+            "flor",
+            "flower"
+          ],
           [
             "rosa",
             "rose"
@@ -6422,6 +7524,14 @@
         "title": "Landscapes",
         "words": [
           [
+            "naturaleza",
+            "nature"
+          ],
+          [
+            "paisaje",
+            "landscape"
+          ],
+          [
             "montaña",
             "mountain"
           ],
@@ -6468,6 +7578,42 @@
           [
             "cascada",
             "waterfall"
+          ],
+          [
+            "mar",
+            "sea"
+          ],
+          [
+            "océano",
+            "ocean"
+          ],
+          [
+            "piedra",
+            "stone"
+          ],
+          [
+            "roca",
+            "rock"
+          ],
+          [
+            "cielo",
+            "sky"
+          ],
+          [
+            "luna",
+            "moon"
+          ],
+          [
+            "charco",
+            "puddle"
+          ],
+          [
+            "arena",
+            "sand"
+          ],
+          [
+            "suelo",
+            "ground"
           ]
         ]
       },
@@ -6475,6 +7621,14 @@
         "id": "c5s12",
         "title": "Weather",
         "words": [
+          [
+            "tiempo",
+            "weather"
+          ],
+          [
+            "tiempo atmosférico",
+            "weather"
+          ],
           [
             "lluvia",
             "rain"
@@ -6514,6 +7668,30 @@
           [
             "relámpago",
             "lightning"
+          ],
+          [
+            "soleado",
+            "sunny"
+          ],
+          [
+            "nublado",
+            "cloudy"
+          ],
+          [
+            "calor",
+            "heat"
+          ],
+          [
+            "frío",
+            "cold"
+          ],
+          [
+            "llovizna",
+            "drizzle"
+          ],
+          [
+            "pronóstico",
+            "forecast"
           ]
         ]
       },
@@ -6560,6 +7738,14 @@
         "title": "Natural disasters",
         "words": [
           [
+            "desastre natural",
+            "natural disaster"
+          ],
+          [
+            "catástrofe",
+            "catastrophe"
+          ],
+          [
             "terremoto",
             "earthquake"
           ],
@@ -6598,6 +7784,14 @@
         "title": "Environmental terminology",
         "words": [
           [
+            "ambiente",
+            "environment"
+          ],
+          [
+            "naturaleza",
+            "nature"
+          ],
+          [
             "medio ambiente",
             "environment"
           ],
@@ -6630,6 +7824,36 @@
             "renewable energy"
           ]
         ]
+      },
+      {
+        "id": "c5s16",
+        "title": "Amphibians",
+        "words": [
+          [
+            "anfibio",
+            "amphibian"
+          ],
+          [
+            "rana",
+            "frog"
+          ],
+          [
+            "sapo",
+            "toad"
+          ],
+          [
+            "salamandra",
+            "salamander"
+          ],
+          [
+            "renacuajo",
+            "tadpole"
+          ],
+          [
+            "tritón",
+            "newt"
+          ]
+        ]
       }
     ]
   },
@@ -6641,6 +7865,18 @@
         "id": "c6s1",
         "title": "Rooms",
         "words": [
+          [
+            "casa",
+            "house"
+          ],
+          [
+            "hogar",
+            "home"
+          ],
+          [
+            "habitación",
+            "room"
+          ],
           [
             "cocina",
             "kitchen"
@@ -6668,6 +7904,26 @@
           [
             "sótano",
             "basement"
+          ],
+          [
+            "pasillo",
+            "hallway"
+          ],
+          [
+            "lavandería",
+            "laundry room"
+          ],
+          [
+            "ático",
+            "attic"
+          ],
+          [
+            "patio",
+            "patio / courtyard"
+          ],
+          [
+            "jardín",
+            "garden"
           ]
         ]
       },
@@ -6675,6 +7931,14 @@
         "id": "c6s2",
         "title": "Furniture",
         "words": [
+          [
+            "mueble",
+            "piece of furniture"
+          ],
+          [
+            "mobiliario",
+            "furniture"
+          ],
           [
             "mesa",
             "table"
@@ -6702,6 +7966,18 @@
           [
             "escritorio",
             "desk"
+          ],
+          [
+            "mesita de noche",
+            "nightstand"
+          ],
+          [
+            "cómoda",
+            "chest of drawers"
+          ],
+          [
+            "sillón",
+            "armchair"
           ]
         ]
       },
@@ -6709,6 +7985,14 @@
         "id": "c6s3",
         "title": "Appliances",
         "words": [
+          [
+            "electrodoméstico",
+            "household appliance"
+          ],
+          [
+            "aparato",
+            "appliance / device"
+          ],
           [
             "nevera",
             "refrigerator"
@@ -6732,6 +8016,26 @@
           [
             "lavavajillas",
             "dishwasher"
+          ],
+          [
+            "congelador",
+            "freezer"
+          ],
+          [
+            "tostadora",
+            "toaster"
+          ],
+          [
+            "cafetera",
+            "coffee maker"
+          ],
+          [
+            "licuadora",
+            "blender"
+          ],
+          [
+            "batidora",
+            "mixer / blender"
           ]
         ]
       },
@@ -6739,6 +8043,14 @@
         "id": "c6s4",
         "title": "Household objects",
         "words": [
+          [
+            "objeto",
+            "object"
+          ],
+          [
+            "objeto doméstico",
+            "household object"
+          ],
           [
             "espejo",
             "mirror"
@@ -6766,6 +8078,30 @@
           [
             "percha",
             "hanger"
+          ],
+          [
+            "bolsa",
+            "bag"
+          ],
+          [
+            "caja",
+            "box"
+          ],
+          [
+            "cesto",
+            "basket"
+          ],
+          [
+            "marco",
+            "frame"
+          ],
+          [
+            "cojín",
+            "cushion"
+          ],
+          [
+            "papelera",
+            "wastebasket"
           ]
         ]
       },
@@ -6773,6 +8109,10 @@
         "id": "c6s5",
         "title": "Bedding",
         "words": [
+          [
+            "ropa de cama",
+            "bedding"
+          ],
           [
             "sábana",
             "sheet"
@@ -6804,6 +8144,10 @@
         "title": "Cleaning supplies",
         "words": [
           [
+            "producto de limpieza",
+            "cleaning product"
+          ],
+          [
             "escoba",
             "broom"
           ],
@@ -6826,6 +8170,22 @@
           [
             "aspiradora",
             "vacuum"
+          ],
+          [
+            "paño",
+            "cloth"
+          ],
+          [
+            "recogedor",
+            "dustpan"
+          ],
+          [
+            "guantes de limpieza",
+            "cleaning gloves"
+          ],
+          [
+            "desinfectante",
+            "disinfectant"
           ]
         ]
       },
@@ -6833,6 +8193,14 @@
         "id": "c6s7",
         "title": "Household chores",
         "words": [
+          [
+            "tarea doméstica",
+            "household chore"
+          ],
+          [
+            "quehacer",
+            "chore"
+          ],
           [
             "limpieza",
             "cleaning"
@@ -6856,6 +8224,26 @@
           [
             "lavar los platos",
             "wash dishes"
+          ],
+          [
+            "barrer",
+            "to sweep"
+          ],
+          [
+            "fregar",
+            "to scrub / mop"
+          ],
+          [
+            "quitar el polvo",
+            "to dust"
+          ],
+          [
+            "sacar la basura",
+            "to take out the trash"
+          ],
+          [
+            "ordenar",
+            "to tidy up"
           ]
         ]
       },
@@ -6863,6 +8251,10 @@
         "id": "c6s8",
         "title": "Tools",
         "words": [
+          [
+            "herramienta",
+            "tool"
+          ],
           [
             "martillo",
             "hammer"
@@ -6894,6 +8286,14 @@
         "title": "Building materials",
         "words": [
           [
+            "material",
+            "material"
+          ],
+          [
+            "material de construcción",
+            "building material"
+          ],
+          [
             "madera",
             "wood"
           ],
@@ -6924,6 +8324,14 @@
         "title": "Utilities",
         "words": [
           [
+            "servicio básico",
+            "basic utility"
+          ],
+          [
+            "suministro",
+            "supply"
+          ],
+          [
             "electricidad",
             "electricity"
           ],
@@ -6942,6 +8350,22 @@
           [
             "alcantarillado",
             "sewerage"
+          ],
+          [
+            "enchufe",
+            "electrical outlet / plug"
+          ],
+          [
+            "interruptor",
+            "switch"
+          ],
+          [
+            "aire acondicionado",
+            "air conditioning"
+          ],
+          [
+            "factura de servicios",
+            "utility bill"
           ]
         ]
       },
@@ -6949,6 +8373,14 @@
         "id": "c6s11",
         "title": "Daily routines",
         "words": [
+          [
+            "vida cotidiana",
+            "daily life"
+          ],
+          [
+            "rutina diaria",
+            "daily routine"
+          ],
           [
             "despertador",
             "alarm clock"
@@ -6974,6 +8406,122 @@
             "nap"
           ]
         ]
+      },
+      {
+        "id": "c6s12",
+        "title": "Parts of a house",
+        "words": [
+          [
+            "casa",
+            "house"
+          ],
+          [
+            "edificio",
+            "building"
+          ],
+          [
+            "puerta",
+            "door"
+          ],
+          [
+            "ventana",
+            "window"
+          ],
+          [
+            "pared",
+            "wall"
+          ],
+          [
+            "techo",
+            "ceiling / roof"
+          ],
+          [
+            "tejado",
+            "roof"
+          ],
+          [
+            "suelo",
+            "floor"
+          ],
+          [
+            "piso",
+            "floor / story"
+          ],
+          [
+            "escalera",
+            "staircase"
+          ],
+          [
+            "pasillo",
+            "hallway"
+          ],
+          [
+            "balcón",
+            "balcony"
+          ],
+          [
+            "entrada",
+            "entrance"
+          ],
+          [
+            "salida",
+            "exit"
+          ],
+          [
+            "jardín",
+            "garden"
+          ],
+          [
+            "fregadero",
+            "kitchen sink"
+          ]
+        ]
+      },
+      {
+        "id": "c6s13",
+        "title": "Bathroom fixtures",
+        "words": [
+          [
+            "baño",
+            "bathroom"
+          ],
+          [
+            "inodoro",
+            "toilet"
+          ],
+          [
+            "lavabo",
+            "washbasin"
+          ],
+          [
+            "grifo",
+            "faucet"
+          ],
+          [
+            "ducha",
+            "shower"
+          ],
+          [
+            "bañera",
+            "bathtub"
+          ],
+          [
+            "desagüe",
+            "drain"
+          ],
+          [
+            "cortina de ducha",
+            "shower curtain"
+          ],
+          [
+            "cisterna",
+            "toilet tank / cistern"
+          ],
+          [
+            "portarrollos",
+            "toilet paper holder"
+          ]
+        ]
       }
     ]
   },
@@ -6985,6 +8533,14 @@
         "id": "c7s1",
         "title": "Clothing",
         "words": [
+          [
+            "ropa",
+            "clothing"
+          ],
+          [
+            "prenda",
+            "garment"
+          ],
           [
             "camisa",
             "shirt"
@@ -7020,6 +8576,42 @@
           [
             "ropa interior",
             "underwear"
+          ],
+          [
+            "calcetín",
+            "sock"
+          ],
+          [
+            "calcetines",
+            "socks"
+          ],
+          [
+            "pijama",
+            "pajamas"
+          ],
+          [
+            "vaqueros",
+            "jeans (Spain)"
+          ],
+          [
+            "jeans",
+            "jeans"
+          ],
+          [
+            "sujetador",
+            "bra"
+          ],
+          [
+            "sostén",
+            "bra (Latin America)"
+          ],
+          [
+            "pantalones cortos",
+            "shorts"
+          ],
+          [
+            "blusa",
+            "blouse"
           ]
         ]
       },
@@ -7027,6 +8619,10 @@
         "id": "c7s2",
         "title": "Footwear",
         "words": [
+          [
+            "calzado",
+            "footwear"
+          ],
           [
             "zapato",
             "shoe"
@@ -7058,6 +8654,10 @@
         "title": "Accessories",
         "words": [
           [
+            "accesorio",
+            "accessory"
+          ],
+          [
             "bolso",
             "handbag"
           ],
@@ -7080,6 +8680,26 @@
           [
             "guantes",
             "gloves"
+          ],
+          [
+            "cremallera",
+            "zipper"
+          ],
+          [
+            "botón",
+            "button"
+          ],
+          [
+            "gafas de sol",
+            "sunglasses"
+          ],
+          [
+            "cartera",
+            "wallet"
+          ],
+          [
+            "paraguas",
+            "umbrella"
           ]
         ]
       },
@@ -7087,6 +8707,14 @@
         "id": "c7s4",
         "title": "Jewelry",
         "words": [
+          [
+            "joya",
+            "jewel / piece of jewelry"
+          ],
+          [
+            "joyería",
+            "jewelry"
+          ],
           [
             "anillo",
             "ring"
@@ -7122,6 +8750,14 @@
         "title": "Fabrics",
         "words": [
           [
+            "tela",
+            "fabric"
+          ],
+          [
+            "tejido",
+            "fabric / textile"
+          ],
+          [
             "algodón",
             "cotton"
           ],
@@ -7152,6 +8788,14 @@
         "title": "Patterns",
         "words": [
           [
+            "patrón",
+            "pattern"
+          ],
+          [
+            "diseño",
+            "design"
+          ],
+          [
             "rayas",
             "stripes"
           ],
@@ -7181,6 +8825,10 @@
         "id": "c7s7",
         "title": "Makeup",
         "words": [
+          [
+            "cosmético",
+            "cosmetic product"
+          ],
           [
             "maquillaje",
             "makeup"
@@ -7216,6 +8864,14 @@
         "title": "Skincare",
         "words": [
           [
+            "piel",
+            "skin"
+          ],
+          [
+            "cuidado de la piel",
+            "skincare"
+          ],
+          [
             "crema",
             "cream"
           ],
@@ -7245,6 +8901,18 @@
         "id": "c7s9",
         "title": "Haircare",
         "words": [
+          [
+            "pelo",
+            "hair"
+          ],
+          [
+            "cabello",
+            "hair"
+          ],
+          [
+            "cuidado del cabello",
+            "haircare"
+          ],
           [
             "champú",
             "shampoo"
@@ -7276,6 +8944,14 @@
         "title": "Hairstyles",
         "words": [
           [
+            "peinado",
+            "hairstyle"
+          ],
+          [
+            "corte de pelo",
+            "haircut"
+          ],
+          [
             "trenza",
             "braid"
           ],
@@ -7305,6 +8981,14 @@
         "id": "c7s11",
         "title": "Beauty treatments",
         "words": [
+          [
+            "belleza",
+            "beauty"
+          ],
+          [
+            "tratamiento de belleza",
+            "beauty treatment"
+          ],
           [
             "manicura",
             "manicure"
@@ -7354,6 +9038,10 @@
           [
             "diseñador",
             "designer"
+          ],
+          [
+            "talla",
+            "clothing size"
           ]
         ]
       }
@@ -7367,6 +9055,10 @@
         "id": "c8s1",
         "title": "Countries",
         "words": [
+          [
+            "país",
+            "country"
+          ],
           [
             "Estados Unidos",
             "United States"
@@ -7444,6 +9136,10 @@
         "title": "Geographical regions",
         "words": [
           [
+            "zona",
+            "area"
+          ],
+          [
             "continente",
             "continent"
           ],
@@ -7474,6 +9170,10 @@
         "title": "Transportation",
         "words": [
           [
+            "medio de transporte",
+            "means of transport"
+          ],
+          [
             "transporte",
             "transport"
           ],
@@ -7492,6 +9192,18 @@
           [
             "tarifa",
             "fare"
+          ],
+          [
+            "taxi",
+            "taxi"
+          ],
+          [
+            "conductor",
+            "driver"
+          ],
+          [
+            "gasolina",
+            "gasoline"
           ]
         ]
       },
@@ -7499,6 +9211,10 @@
         "id": "c8s5",
         "title": "Vehicles",
         "words": [
+          [
+            "vehículo",
+            "vehicle"
+          ],
           [
             "coche",
             "car"
@@ -7526,6 +9242,10 @@
           [
             "barco",
             "ship"
+          ],
+          [
+            "camioneta",
+            "pickup truck / van"
           ]
         ]
       },
@@ -7533,6 +9253,14 @@
         "id": "c8s6",
         "title": "Roads",
         "words": [
+          [
+            "vía",
+            "road / route"
+          ],
+          [
+            "camino",
+            "road / path"
+          ],
           [
             "carretera",
             "road"
@@ -7564,6 +9292,10 @@
         "title": "Traffic",
         "words": [
           [
+            "tránsito",
+            "traffic"
+          ],
+          [
             "tráfico",
             "traffic"
           ],
@@ -7582,6 +9314,22 @@
           [
             "accidente",
             "accident"
+          ],
+          [
+            "cinturón de seguridad",
+            "seat belt"
+          ],
+          [
+            "estacionamiento",
+            "parking"
+          ],
+          [
+            "aparcamiento",
+            "parking (Spain)"
+          ],
+          [
+            "multa",
+            "fine"
           ]
         ]
       },
@@ -7612,6 +9360,42 @@
           [
             "terminal",
             "terminal"
+          ],
+          [
+            "maleta",
+            "suitcase"
+          ],
+          [
+            "retraso",
+            "delay"
+          ],
+          [
+            "cancelación",
+            "cancellation"
+          ],
+          [
+            "asiento",
+            "seat"
+          ],
+          [
+            "tarjeta de embarque",
+            "boarding pass"
+          ],
+          [
+            "puerta de embarque",
+            "boarding gate"
+          ],
+          [
+            "equipaje de mano",
+            "carry-on luggage"
+          ],
+          [
+            "llegada",
+            "arrival"
+          ],
+          [
+            "salida",
+            "departure"
           ]
         ]
       },
@@ -7619,6 +9403,10 @@
         "id": "c8s9",
         "title": "Hotels",
         "words": [
+          [
+            "hospedaje",
+            "accommodation"
+          ],
           [
             "hotel",
             "hotel"
@@ -7642,6 +9430,18 @@
           [
             "alojamiento",
             "accommodation"
+          ],
+          [
+            "llave",
+            "key"
+          ],
+          [
+            "registro de entrada",
+            "check-in"
+          ],
+          [
+            "registro de salida",
+            "check-out"
           ]
         ]
       },
@@ -7649,6 +9449,10 @@
         "id": "c8s10",
         "title": "Public transportation",
         "words": [
+          [
+            "transporte público",
+            "public transportation"
+          ],
           [
             "autobús",
             "bus"
@@ -7672,6 +9476,18 @@
           [
             "andén",
             "platform"
+          ],
+          [
+            "transbordo",
+            "transfer"
+          ],
+          [
+            "horario",
+            "timetable"
+          ],
+          [
+            "billete de ida y vuelta",
+            "round-trip ticket"
           ]
         ]
       },
@@ -7679,6 +9495,14 @@
         "id": "c8s11",
         "title": "Travel documents",
         "words": [
+          [
+            "documento",
+            "document"
+          ],
+          [
+            "documento de viaje",
+            "travel document"
+          ],
           [
             "pasaporte",
             "passport"
@@ -7705,6 +9529,10 @@
         "id": "c8s12",
         "title": "Tourism",
         "words": [
+          [
+            "turismo",
+            "tourism"
+          ],
           [
             "turista",
             "tourist"
@@ -7735,6 +9563,14 @@
         "id": "c8s13",
         "title": "Navigation",
         "words": [
+          [
+            "navegación",
+            "navigation"
+          ],
+          [
+            "orientación",
+            "orientation"
+          ],
           [
             "mapa",
             "map"
@@ -7768,6 +9604,14 @@
         "title": "Stores",
         "words": [
           [
+            "comercio",
+            "shop / trade"
+          ],
+          [
+            "establecimiento",
+            "business establishment"
+          ],
+          [
             "tienda",
             "store"
           ],
@@ -7798,6 +9642,10 @@
         "title": "Shopping terminology",
         "words": [
           [
+            "compras",
+            "shopping"
+          ],
+          [
             "compra",
             "purchase"
           ],
@@ -7820,6 +9668,26 @@
           [
             "producto",
             "product"
+          ],
+          [
+            "caja",
+            "checkout / cash register"
+          ],
+          [
+            "cajero",
+            "cashier"
+          ],
+          [
+            "probador",
+            "fitting room"
+          ],
+          [
+            "talla",
+            "size"
+          ],
+          [
+            "bolsa de compras",
+            "shopping bag"
           ]
         ]
       },
@@ -7858,6 +9726,10 @@
         "title": "Banking",
         "words": [
           [
+            "banca",
+            "banking"
+          ],
+          [
             "banco",
             "bank"
           ],
@@ -7880,6 +9752,18 @@
           [
             "préstamo",
             "loan"
+          ],
+          [
+            "cajero automático",
+            "ATM"
+          ],
+          [
+            "cuenta corriente",
+            "checking account"
+          ],
+          [
+            "cuenta de ahorros",
+            "savings account"
           ]
         ]
       },
@@ -7887,6 +9771,10 @@
         "id": "c9s5",
         "title": "Payments",
         "words": [
+          [
+            "método de pago",
+            "payment method"
+          ],
           [
             "pago",
             "payment"
@@ -7906,6 +9794,18 @@
           [
             "factura",
             "invoice"
+          ],
+          [
+            "tarjeta de crédito",
+            "credit card"
+          ],
+          [
+            "tarjeta de débito",
+            "debit card"
+          ],
+          [
+            "propina",
+            "tip"
           ]
         ]
       },
@@ -7965,6 +9865,14 @@
         "id": "c9s8",
         "title": "Personal finances",
         "words": [
+          [
+            "finanzas",
+            "finances"
+          ],
+          [
+            "finanzas personales",
+            "personal finances"
+          ],
           [
             "presupuesto",
             "budget"
@@ -8064,6 +9972,48 @@
             "refund"
           ]
         ]
+      },
+      {
+        "id": "c9s12",
+        "title": "Housing expenses",
+        "words": [
+          [
+            "vivienda",
+            "housing"
+          ],
+          [
+            "alquiler",
+            "rent"
+          ],
+          [
+            "renta",
+            "rent (Latin America)"
+          ],
+          [
+            "hipoteca",
+            "mortgage"
+          ],
+          [
+            "depósito",
+            "deposit"
+          ],
+          [
+            "factura de servicios",
+            "utility bill"
+          ],
+          [
+            "arrendador",
+            "landlord"
+          ],
+          [
+            "inquilino",
+            "tenant"
+          ],
+          [
+            "gastos de comunidad",
+            "building association fees"
+          ]
+        ]
       }
     ]
   },
@@ -8075,6 +10025,18 @@
         "id": "c10s1",
         "title": "School subjects",
         "words": [
+          [
+            "escuela",
+            "school"
+          ],
+          [
+            "materia",
+            "school subject"
+          ],
+          [
+            "asignatura",
+            "school subject"
+          ],
           [
             "matemáticas",
             "mathematics"
@@ -8106,6 +10068,10 @@
         "title": "School supplies",
         "words": [
           [
+            "material escolar",
+            "school supplies"
+          ],
+          [
             "lápiz",
             "pencil"
           ],
@@ -8128,6 +10094,18 @@
           [
             "goma",
             "eraser"
+          ],
+          [
+            "borrador",
+            "eraser"
+          ],
+          [
+            "tijeras",
+            "scissors"
+          ],
+          [
+            "pegamento",
+            "glue"
           ]
         ]
       },
@@ -8135,6 +10113,14 @@
         "id": "c10s3",
         "title": "Academic terminology",
         "words": [
+          [
+            "educación",
+            "education"
+          ],
+          [
+            "estudio",
+            "study"
+          ],
           [
             "examen",
             "exam"
@@ -8158,6 +10144,26 @@
           [
             "beca",
             "scholarship"
+          ],
+          [
+            "clase",
+            "class"
+          ],
+          [
+            "lección",
+            "lesson"
+          ],
+          [
+            "estudiante",
+            "student"
+          ],
+          [
+            "profesor",
+            "teacher"
+          ],
+          [
+            "grado",
+            "grade / degree"
           ]
         ]
       },
@@ -8165,6 +10171,14 @@
         "id": "c10s4",
         "title": "Qualifications",
         "words": [
+          [
+            "cualificación",
+            "qualification"
+          ],
+          [
+            "formación",
+            "training / education"
+          ],
           [
             "título",
             "degree"
@@ -8192,6 +10206,14 @@
         "title": "Workplace terminology",
         "words": [
           [
+            "trabajo",
+            "work"
+          ],
+          [
+            "lugar de trabajo",
+            "workplace"
+          ],
+          [
             "oficina",
             "office"
           ],
@@ -8214,6 +10236,22 @@
           [
             "horario",
             "schedule"
+          ],
+          [
+            "compañero de trabajo",
+            "coworker"
+          ],
+          [
+            "descanso",
+            "break"
+          ],
+          [
+            "vacaciones",
+            "vacation"
+          ],
+          [
+            "plazo",
+            "deadline"
           ]
         ]
       },
@@ -8221,6 +10259,10 @@
         "id": "c10s6",
         "title": "Office supplies",
         "words": [
+          [
+            "material de oficina",
+            "office supplies"
+          ],
           [
             "papel",
             "paper"
@@ -8296,6 +10338,26 @@
           [
             "despido",
             "dismissal"
+          ],
+          [
+            "solicitud de empleo",
+            "job application"
+          ],
+          [
+            "currículum",
+            "résumé"
+          ],
+          [
+            "salario",
+            "salary"
+          ],
+          [
+            "prestaciones",
+            "benefits"
+          ],
+          [
+            "jornada laboral",
+            "workday"
           ]
         ]
       },
@@ -8303,6 +10365,10 @@
         "id": "c10s9",
         "title": "Management",
         "words": [
+          [
+            "administración",
+            "management"
+          ],
           [
             "gestión",
             "management"
@@ -8330,6 +10396,14 @@
         "title": "Marketing",
         "words": [
           [
+            "marketing",
+            "marketing"
+          ],
+          [
+            "mercadotecnia",
+            "marketing"
+          ],
+          [
             "publicidad",
             "advertising"
           ],
@@ -8356,6 +10430,10 @@
         "title": "Sales",
         "words": [
           [
+            "ventas",
+            "sales"
+          ],
+          [
             "venta",
             "sale"
           ],
@@ -8381,6 +10459,10 @@
         "id": "c10s12",
         "title": "Customer service",
         "words": [
+          [
+            "servicio al cliente",
+            "customer service"
+          ],
           [
             "atención al cliente",
             "customer service"
@@ -8414,6 +10496,18 @@
         "title": "Hobbies",
         "words": [
           [
+            "afición",
+            "hobby"
+          ],
+          [
+            "entretenimiento",
+            "entertainment"
+          ],
+          [
+            "ocio",
+            "leisure"
+          ],
+          [
             "pasatiempo",
             "hobby"
           ],
@@ -8440,6 +10534,10 @@
         "title": "Sports",
         "words": [
           [
+            "deporte",
+            "sport"
+          ],
+          [
             "fútbol",
             "soccer"
           ],
@@ -8462,6 +10560,22 @@
           [
             "ciclismo",
             "cycling"
+          ],
+          [
+            "voleibol",
+            "volleyball"
+          ],
+          [
+            "atletismo",
+            "track and field"
+          ],
+          [
+            "partido",
+            "match"
+          ],
+          [
+            "jugador",
+            "player"
           ]
         ]
       },
@@ -8492,6 +10606,18 @@
           [
             "estribillo",
             "chorus"
+          ],
+          [
+            "cantante",
+            "singer"
+          ],
+          [
+            "álbum",
+            "album"
+          ],
+          [
+            "banda",
+            "band"
           ]
         ]
       },
@@ -8499,6 +10625,10 @@
         "id": "c11s4",
         "title": "Musical instruments",
         "words": [
+          [
+            "instrumento musical",
+            "musical instrument"
+          ],
           [
             "guitarra",
             "guitar"
@@ -8586,6 +10716,10 @@
         "title": "Books",
         "words": [
           [
+            "literatura",
+            "literature"
+          ],
+          [
             "libro",
             "book"
           ],
@@ -8608,6 +10742,18 @@
           [
             "página",
             "page"
+          ],
+          [
+            "biblioteca",
+            "library"
+          ],
+          [
+            "lector",
+            "reader"
+          ],
+          [
+            "revista",
+            "magazine"
           ]
         ]
       },
@@ -8641,6 +10787,10 @@
         "id": "c11s9",
         "title": "Dancing",
         "words": [
+          [
+            "danza",
+            "dance"
+          ],
           [
             "baile",
             "dance"
@@ -8720,6 +10870,14 @@
         "title": "Holidays",
         "words": [
           [
+            "día festivo",
+            "holiday"
+          ],
+          [
+            "festividad",
+            "holiday / festivity"
+          ],
+          [
             "Navidad",
             "Christmas"
           ],
@@ -8738,6 +10896,14 @@
           [
             "Día de Acción de Gracias",
             "Thanksgiving"
+          ],
+          [
+            "regalo",
+            "gift"
+          ],
+          [
+            "vacaciones",
+            "holidays / vacation"
           ]
         ]
       },
@@ -8745,6 +10911,10 @@
         "id": "c11s13",
         "title": "Nightlife",
         "words": [
+          [
+            "vida nocturna",
+            "nightlife"
+          ],
           [
             "discoteca",
             "nightclub"
@@ -8772,6 +10942,10 @@
         "title": "Dating",
         "words": [
           [
+            "citas",
+            "dating"
+          ],
+          [
             "cita",
             "date"
           ],
@@ -8797,6 +10971,10 @@
         "id": "c11s15",
         "title": "Humor",
         "words": [
+          [
+            "humor",
+            "humor"
+          ],
           [
             "chiste",
             "joke"
@@ -8830,6 +11008,14 @@
         "title": "Computers",
         "words": [
           [
+            "tecnología",
+            "technology"
+          ],
+          [
+            "equipo informático",
+            "computer equipment"
+          ],
+          [
             "computadora",
             "computer"
           ],
@@ -8852,6 +11038,26 @@
           [
             "archivo",
             "file"
+          ],
+          [
+            "portátil",
+            "laptop"
+          ],
+          [
+            "monitor",
+            "monitor"
+          ],
+          [
+            "carpeta",
+            "folder"
+          ],
+          [
+            "memoria",
+            "memory"
+          ],
+          [
+            "disco duro",
+            "hard drive"
           ]
         ]
       },
@@ -8859,6 +11065,14 @@
         "id": "c12s2",
         "title": "Mobile phones",
         "words": [
+          [
+            "teléfono",
+            "telephone"
+          ],
+          [
+            "teléfono móvil",
+            "mobile phone"
+          ],
           [
             "celular",
             "cell phone"
@@ -8878,6 +11092,18 @@
           [
             "llamada",
             "call"
+          ],
+          [
+            "pantalla táctil",
+            "touchscreen"
+          ],
+          [
+            "número de teléfono",
+            "phone number"
+          ],
+          [
+            "contacto",
+            "contact"
           ]
         ]
       },
@@ -8885,6 +11111,10 @@
         "id": "c12s3",
         "title": "Internet",
         "words": [
+          [
+            "internet",
+            "internet"
+          ],
           [
             "red",
             "network"
@@ -8904,6 +11134,34 @@
           [
             "contraseña",
             "password"
+          ],
+          [
+            "correo electrónico",
+            "email"
+          ],
+          [
+            "usuario",
+            "user"
+          ],
+          [
+            "wifi",
+            "Wi-Fi"
+          ],
+          [
+            "conexión",
+            "connection"
+          ],
+          [
+            "inicio de sesión",
+            "login"
+          ],
+          [
+            "descarga",
+            "download"
+          ],
+          [
+            "botón",
+            "button"
           ]
         ]
       },
@@ -8911,6 +11169,10 @@
         "id": "c12s4",
         "title": "Social media",
         "words": [
+          [
+            "redes sociales",
+            "social media"
+          ],
           [
             "red social",
             "social network"
@@ -8930,6 +11192,18 @@
           [
             "perfil",
             "profile"
+          ],
+          [
+            "cuenta",
+            "account"
+          ],
+          [
+            "me gusta",
+            "like"
+          ],
+          [
+            "compartir",
+            "to share"
           ]
         ]
       },
@@ -8937,6 +11211,10 @@
         "id": "c12s5",
         "title": "Photography",
         "words": [
+          [
+            "fotografía",
+            "photography"
+          ],
           [
             "foto",
             "photo"
@@ -8990,6 +11268,10 @@
         "title": "Messaging",
         "words": [
           [
+            "mensajería",
+            "messaging"
+          ],
+          [
             "mensaje",
             "message"
           ],
@@ -9015,6 +11297,10 @@
         "id": "c12s8",
         "title": "Software",
         "words": [
+          [
+            "software",
+            "software"
+          ],
           [
             "programa",
             "program"
@@ -9067,6 +11353,18 @@
         "id": "c12s10",
         "title": "News and journalism",
         "words": [
+          [
+            "periodismo",
+            "journalism"
+          ],
+          [
+            "noticias",
+            "news"
+          ],
+          [
+            "medios de comunicación",
+            "media"
+          ],
           [
             "noticia",
             "news story"
@@ -9156,6 +11454,10 @@
         "title": "Elections",
         "words": [
           [
+            "elecciones",
+            "elections"
+          ],
+          [
             "elección",
             "election"
           ],
@@ -9182,6 +11484,10 @@
         "title": "Law",
         "words": [
           [
+            "legislación",
+            "legislation"
+          ],
+          [
             "ley",
             "law"
           ],
@@ -9207,6 +11513,10 @@
         "id": "c13s5",
         "title": "Crime",
         "words": [
+          [
+            "crimen",
+            "crime"
+          ],
           [
             "delito",
             "crime"
@@ -9285,6 +11595,10 @@
         "id": "c13s8",
         "title": "International relations",
         "words": [
+          [
+            "relaciones internacionales",
+            "international relations"
+          ],
           [
             "diplomacia",
             "diplomacy"
@@ -9442,6 +11756,14 @@
         "title": "Social issues",
         "words": [
           [
+            "sociedad",
+            "society"
+          ],
+          [
+            "problema social",
+            "social issue"
+          ],
+          [
             "pobreza",
             "poverty"
           ],
@@ -9486,6 +11808,26 @@
           [
             "rescate",
             "rescue"
+          ],
+          [
+            "ayuda",
+            "help"
+          ],
+          [
+            "peligro",
+            "danger"
+          ],
+          [
+            "alarma",
+            "alarm"
+          ],
+          [
+            "incendio",
+            "fire"
+          ],
+          [
+            "hospital",
+            "hospital"
           ]
         ]
       }
@@ -9499,6 +11841,14 @@
         "id": "c14s1",
         "title": "Size",
         "words": [
+          [
+            "tamaño",
+            "size"
+          ],
+          [
+            "dimensión",
+            "dimension"
+          ],
           [
             "gigante",
             "giant"
@@ -9518,6 +11868,18 @@
           [
             "mediano",
             "medium"
+          ],
+          [
+            "grande",
+            "big"
+          ],
+          [
+            "pequeño",
+            "small"
+          ],
+          [
+            "enorme",
+            "huge"
           ]
         ]
       },
@@ -9525,6 +11887,10 @@
         "id": "c14s2",
         "title": "Quantity",
         "words": [
+          [
+            "cantidad",
+            "quantity"
+          ],
           [
             "mucho",
             "much"
@@ -9552,6 +11918,10 @@
         "title": "Quality",
         "words": [
           [
+            "calidad",
+            "quality"
+          ],
+          [
             "excelente",
             "excellent"
           ],
@@ -9570,6 +11940,34 @@
           [
             "defectuoso",
             "defective"
+          ],
+          [
+            "fácil",
+            "easy"
+          ],
+          [
+            "difícil",
+            "difficult"
+          ],
+          [
+            "bueno",
+            "good"
+          ],
+          [
+            "malo",
+            "bad"
+          ],
+          [
+            "mejor",
+            "better"
+          ],
+          [
+            "peor",
+            "worse"
+          ],
+          [
+            "perfecto",
+            "perfect"
           ]
         ]
       },
@@ -9604,6 +12002,10 @@
         "title": "Speed",
         "words": [
           [
+            "velocidad",
+            "speed"
+          ],
+          [
             "veloz",
             "swift"
           ],
@@ -9629,6 +12031,10 @@
         "id": "c14s6",
         "title": "Distance",
         "words": [
+          [
+            "distancia",
+            "distance"
+          ],
           [
             "cercano",
             "nearby"
@@ -9656,6 +12062,10 @@
         "title": "Temperature",
         "words": [
           [
+            "temperatura",
+            "temperature"
+          ],
+          [
             "caliente",
             "hot"
           ],
@@ -9681,6 +12091,10 @@
         "id": "c14s8",
         "title": "Age",
         "words": [
+          [
+            "edad",
+            "age"
+          ],
           [
             "nuevo",
             "new"
@@ -9708,6 +12122,14 @@
         "title": "Condition",
         "words": [
           [
+            "estado",
+            "condition / state"
+          ],
+          [
+            "condición",
+            "condition"
+          ],
+          [
             "intacto",
             "intact"
           ],
@@ -9726,6 +12148,42 @@
           [
             "sucio",
             "dirty"
+          ],
+          [
+            "lleno",
+            "full"
+          ],
+          [
+            "vacío",
+            "empty"
+          ],
+          [
+            "abierto",
+            "open"
+          ],
+          [
+            "cerrado",
+            "closed"
+          ],
+          [
+            "ocupado",
+            "busy / occupied"
+          ],
+          [
+            "libre",
+            "free / available"
+          ],
+          [
+            "seguro",
+            "safe"
+          ],
+          [
+            "peligroso",
+            "dangerous"
+          ],
+          [
+            "listo",
+            "ready"
           ]
         ]
       },
@@ -9733,6 +12191,10 @@
         "id": "c14s10",
         "title": "Appearance",
         "words": [
+          [
+            "apariencia",
+            "appearance"
+          ],
           [
             "elegante",
             "elegant"
@@ -9760,6 +12222,10 @@
         "title": "Texture",
         "words": [
           [
+            "textura",
+            "texture"
+          ],
+          [
             "áspero",
             "rough"
           ],
@@ -9785,6 +12251,10 @@
         "id": "c14s12",
         "title": "Sound",
         "words": [
+          [
+            "sonido",
+            "sound"
+          ],
           [
             "ruido",
             "noise"
@@ -9812,6 +12282,10 @@
         "title": "Frequency",
         "words": [
           [
+            "frecuencia",
+            "frequency"
+          ],
+          [
             "frecuente",
             "frequent"
           ],
@@ -9837,6 +12311,10 @@
         "id": "c14s14",
         "title": "Intensity",
         "words": [
+          [
+            "intensidad",
+            "intensity"
+          ],
           [
             "fuerte",
             "strong"
@@ -9864,6 +12342,14 @@
         "title": "Similarities and differences",
         "words": [
           [
+            "semejanza",
+            "similarity"
+          ],
+          [
+            "diferencia",
+            "difference"
+          ],
+          [
             "igual",
             "same"
           ],
@@ -9882,6 +12368,14 @@
           [
             "opuesto",
             "opposite"
+          ],
+          [
+            "diferente",
+            "different"
+          ],
+          [
+            "mismo",
+            "same"
           ]
         ]
       },
@@ -9916,6 +12410,14 @@
         "title": "Abstract concepts",
         "words": [
           [
+            "concepto",
+            "concept"
+          ],
+          [
+            "idea",
+            "idea"
+          ],
+          [
             "libertad",
             "freedom"
           ],
@@ -9938,6 +12440,38 @@
           [
             "sentido",
             "meaning"
+          ],
+          [
+            "posible",
+            "possible"
+          ],
+          [
+            "imposible",
+            "impossible"
+          ],
+          [
+            "verdadero",
+            "true"
+          ],
+          [
+            "falso",
+            "false"
+          ],
+          [
+            "importante",
+            "important"
+          ],
+          [
+            "necesario",
+            "necessary"
+          ],
+          [
+            "correcto",
+            "correct"
+          ],
+          [
+            "incorrecto",
+            "incorrect"
           ]
         ]
       }
@@ -9951,6 +12485,14 @@
         "id": "c15s1",
         "title": "Personal pronouns",
         "words": [
+          [
+            "pronombre",
+            "pronoun"
+          ],
+          [
+            "pronombre personal",
+            "personal pronoun"
+          ],
           [
             "yo",
             "I"
@@ -9990,6 +12532,18 @@
           [
             "vos",
             "you (regional)"
+          ],
+          [
+            "ellas",
+            "they (feminine)"
+          ],
+          [
+            "nosotras",
+            "we (feminine)"
+          ],
+          [
+            "vosotras",
+            "you (feminine plural, Spain)"
           ]
         ]
       },
@@ -9997,6 +12551,10 @@
         "id": "c15s2",
         "title": "Possessive pronouns",
         "words": [
+          [
+            "pronombre posesivo",
+            "possessive pronoun"
+          ],
           [
             "mío",
             "mine"
@@ -10024,6 +12582,10 @@
         "title": "Demonstratives",
         "words": [
           [
+            "demostrativo",
+            "demonstrative"
+          ],
+          [
             "este",
             "this"
           ],
@@ -10046,6 +12608,42 @@
           [
             "aquello",
             "that thing over there"
+          ],
+          [
+            "esta",
+            "this (feminine)"
+          ],
+          [
+            "estos",
+            "these (masculine)"
+          ],
+          [
+            "estas",
+            "these (feminine)"
+          ],
+          [
+            "esa",
+            "that (feminine)"
+          ],
+          [
+            "esos",
+            "those (masculine)"
+          ],
+          [
+            "esas",
+            "those (feminine)"
+          ],
+          [
+            "aquella",
+            "that over there (feminine)"
+          ],
+          [
+            "aquellos",
+            "those over there (masculine)"
+          ],
+          [
+            "aquellas",
+            "those over there (feminine)"
           ]
         ]
       },
@@ -10053,6 +12651,10 @@
         "id": "c15s4",
         "title": "Articles",
         "words": [
+          [
+            "artículo",
+            "article"
+          ],
           [
             "el",
             "the (masculine)"
@@ -10095,6 +12697,10 @@
         "id": "c15s5",
         "title": "Prepositions",
         "words": [
+          [
+            "preposición",
+            "preposition"
+          ],
           [
             "a",
             "to"
@@ -10162,6 +12768,22 @@
           [
             "tras",
             "after"
+          ],
+          [
+            "según",
+            "according to"
+          ],
+          [
+            "mediante",
+            "by means of"
+          ],
+          [
+            "al",
+            "to the (a + el)"
+          ],
+          [
+            "del",
+            "of / from the (de + el)"
           ]
         ]
       },
@@ -10169,6 +12791,10 @@
         "id": "c15s6",
         "title": "Conjunctions",
         "words": [
+          [
+            "conjunción",
+            "conjunction"
+          ],
           [
             "que",
             "that"
@@ -10220,6 +12846,14 @@
           [
             "mientras",
             "while"
+          ],
+          [
+            "sino que",
+            "but rather"
+          ],
+          [
+            "tanto... como",
+            "both... and"
           ]
         ]
       },
@@ -10227,6 +12861,10 @@
         "id": "c15s7",
         "title": "Relative pronouns",
         "words": [
+          [
+            "pronombre relativo",
+            "relative pronoun"
+          ],
           [
             "que",
             "that / which / who"
@@ -10278,6 +12916,14 @@
         "title": "Adverbs of time",
         "words": [
           [
+            "adverbio",
+            "adverb"
+          ],
+          [
+            "adverbio de tiempo",
+            "adverb of time"
+          ],
+          [
             "ahora",
             "now"
           ],
@@ -10296,6 +12942,34 @@
           [
             "después",
             "afterwards"
+          ],
+          [
+            "ya",
+            "already / now"
+          ],
+          [
+            "todavía",
+            "still / yet"
+          ],
+          [
+            "antes",
+            "before"
+          ],
+          [
+            "luego",
+            "then / later"
+          ],
+          [
+            "pronto",
+            "soon"
+          ],
+          [
+            "temprano",
+            "early"
+          ],
+          [
+            "tarde",
+            "late"
           ]
         ]
       },
@@ -10303,6 +12977,14 @@
         "id": "c15s9",
         "title": "Adverbs of place",
         "words": [
+          [
+            "lugar",
+            "place"
+          ],
+          [
+            "adverbio de lugar",
+            "adverb of place"
+          ],
           [
             "aquí",
             "here"
@@ -10322,6 +13004,30 @@
           [
             "afuera",
             "outside"
+          ],
+          [
+            "acá",
+            "here"
+          ],
+          [
+            "allá",
+            "over there"
+          ],
+          [
+            "ahí",
+            "there"
+          ],
+          [
+            "adentro",
+            "inside"
+          ],
+          [
+            "encima",
+            "above / on top"
+          ],
+          [
+            "debajo",
+            "below"
           ]
         ]
       },
@@ -10329,6 +13035,14 @@
         "id": "c15s10",
         "title": "Adverbs of manner",
         "words": [
+          [
+            "manera",
+            "manner"
+          ],
+          [
+            "adverbio de modo",
+            "adverb of manner"
+          ],
           [
             "bien",
             "well"
@@ -10348,6 +13062,26 @@
           [
             "rápidamente",
             "quickly"
+          ],
+          [
+            "también",
+            "also"
+          ],
+          [
+            "tampoco",
+            "neither / not either"
+          ],
+          [
+            "solo",
+            "only"
+          ],
+          [
+            "solamente",
+            "only"
+          ],
+          [
+            "juntos",
+            "together"
           ]
         ]
       },
@@ -10355,6 +13089,10 @@
         "id": "c15s11",
         "title": "Adverbs of frequency",
         "words": [
+          [
+            "adverbio de frecuencia",
+            "adverb of frequency"
+          ],
           [
             "siempre",
             "always"
@@ -10382,6 +13120,10 @@
         "title": "Adverbs of quantity",
         "words": [
           [
+            "adverbio de cantidad",
+            "adverb of quantity"
+          ],
+          [
             "muy",
             "very"
           ],
@@ -10400,6 +13142,22 @@
           [
             "demasiado",
             "too much"
+          ],
+          [
+            "casi",
+            "almost"
+          ],
+          [
+            "tan",
+            "so / as"
+          ],
+          [
+            "tanto",
+            "so much"
+          ],
+          [
+            "suficiente",
+            "enough"
           ]
         ]
       },
@@ -10407,6 +13165,10 @@
         "id": "c15s13",
         "title": "Indefinite words",
         "words": [
+          [
+            "indefinido",
+            "indefinite word"
+          ],
           [
             "algo",
             "something"
@@ -10434,6 +13196,26 @@
           [
             "ninguno",
             "none"
+          ],
+          [
+            "todo",
+            "all / everything"
+          ],
+          [
+            "otro",
+            "other / another"
+          ],
+          [
+            "cada",
+            "each / every"
+          ],
+          [
+            "mismo",
+            "same / self"
+          ],
+          [
+            "ambos",
+            "both"
           ]
         ]
       },
@@ -10441,6 +13223,10 @@
         "id": "c15s14",
         "title": "Connecting words",
         "words": [
+          [
+            "conector",
+            "linking word"
+          ],
           [
             "además",
             "also"
@@ -10468,6 +13254,10 @@
         "title": "Transitional expressions",
         "words": [
           [
+            "transición",
+            "transition"
+          ],
+          [
             "en primer lugar",
             "firstly"
           ],
@@ -10490,6 +13280,10 @@
         "title": "Interjections",
         "words": [
           [
+            "interjección",
+            "interjection"
+          ],
+          [
             "ay",
             "ouch"
           ],
@@ -10510,6 +13304,126 @@
             "bravo"
           ]
         ]
+      },
+      {
+        "id": "c15s17",
+        "title": "Object pronouns",
+        "words": [
+          [
+            "pronombre de objeto",
+            "object pronoun"
+          ],
+          [
+            "me",
+            "me / to me"
+          ],
+          [
+            "te",
+            "you / to you"
+          ],
+          [
+            "lo",
+            "him / it (masculine direct object)"
+          ],
+          [
+            "la",
+            "her / it (feminine direct object)"
+          ],
+          [
+            "le",
+            "to him / her / you (formal)"
+          ],
+          [
+            "se",
+            "reflexive pronoun / indirect-object pronoun before lo, la, los, las"
+          ],
+          [
+            "nos",
+            "us / to us"
+          ],
+          [
+            "os",
+            "you / to you (plural, Spain)"
+          ],
+          [
+            "los",
+            "them (masculine direct object)"
+          ],
+          [
+            "las",
+            "them (feminine direct object)"
+          ],
+          [
+            "les",
+            "to them / you (plural)"
+          ]
+        ]
+      },
+      {
+        "id": "c15s18",
+        "title": "Possessive adjectives",
+        "words": [
+          [
+            "adjetivo posesivo",
+            "possessive adjective"
+          ],
+          [
+            "mi",
+            "my"
+          ],
+          [
+            "mis",
+            "my (plural noun)"
+          ],
+          [
+            "tu",
+            "your (informal)"
+          ],
+          [
+            "tus",
+            "your (informal, plural noun)"
+          ],
+          [
+            "su",
+            "his / her / your (formal) / their"
+          ],
+          [
+            "sus",
+            "his / her / your / their (plural noun)"
+          ],
+          [
+            "nuestro",
+            "our (masculine singular)"
+          ],
+          [
+            "nuestra",
+            "our (feminine singular)"
+          ],
+          [
+            "nuestros",
+            "our (masculine plural)"
+          ],
+          [
+            "nuestras",
+            "our (feminine plural)"
+          ],
+          [
+            "vuestro",
+            "your (plural Spain, masculine singular)"
+          ],
+          [
+            "vuestra",
+            "your (plural Spain, feminine singular)"
+          ],
+          [
+            "vuestros",
+            "your (plural Spain, masculine plural)"
+          ],
+          [
+            "vuestras",
+            "your (plural Spain, feminine plural)"
+          ]
+        ]
       }
     ]
   },
@@ -10521,6 +13435,18 @@
         "id": "c16s1",
         "title": "Everyday slang",
         "words": [
+          [
+            "jerga",
+            "slang"
+          ],
+          [
+            "coloquial",
+            "colloquial"
+          ],
+          [
+            "expresión coloquial",
+            "colloquial expression"
+          ],
           [
             "chévere",
             "cool"
@@ -10552,6 +13478,10 @@
         "title": "Regional slang",
         "words": [
           [
+            "regionalismo",
+            "regional expression"
+          ],
+          [
             "chido",
             "cool (Mexico)"
           ],
@@ -10577,6 +13507,14 @@
         "id": "c16s3",
         "title": "Terms of affection",
         "words": [
+          [
+            "afecto",
+            "affection"
+          ],
+          [
+            "apodo cariñoso",
+            "pet name"
+          ],
           [
             "cariño",
             "darling"
@@ -10604,6 +13542,14 @@
         "title": "Compliments",
         "words": [
           [
+            "cumplido",
+            "compliment"
+          ],
+          [
+            "halago",
+            "compliment"
+          ],
+          [
             "qué guapa",
             "how pretty"
           ],
@@ -10625,6 +13571,10 @@
         "id": "c16s5",
         "title": "Insults",
         "words": [
+          [
+            "insulto",
+            "insult"
+          ],
           [
             "tonto",
             "fool"
@@ -10652,6 +13602,14 @@
         "title": "Profanity",
         "words": [
           [
+            "palabrota",
+            "swear word"
+          ],
+          [
+            "grosería",
+            "profanity"
+          ],
+          [
             "mierda",
             "shit"
           ],
@@ -10678,6 +13636,14 @@
         "title": "Idioms",
         "words": [
           [
+            "modismo",
+            "idiom"
+          ],
+          [
+            "dicho",
+            "saying"
+          ],
+          [
             "estar en las nubes",
             "to be daydreaming"
           ],
@@ -10700,6 +13666,14 @@
         "title": "Figurative expressions",
         "words": [
           [
+            "sentido figurado",
+            "figurative meaning"
+          ],
+          [
+            "metáfora",
+            "metaphor"
+          ],
+          [
             "romper el hielo",
             "break the ice"
           ],
@@ -10721,6 +13695,10 @@
         "id": "c16s9",
         "title": "Conversational fillers",
         "words": [
+          [
+            "muletilla",
+            "filler word"
+          ],
           [
             "pues",
             "well"
@@ -10748,6 +13726,10 @@
         "title": "Social media abbreviations",
         "words": [
           [
+            "abreviatura",
+            "abbreviation"
+          ],
+          [
             "tqm",
             "love you lots"
           ],
@@ -10774,6 +13756,10 @@
         "title": "Music and lyrical expressions",
         "words": [
           [
+            "letra de canción",
+            "song lyrics"
+          ],
+          [
             "te extraño",
             "I miss you"
           ],
@@ -10799,6 +13785,10 @@
         "id": "c16s12",
         "title": "Double meanings",
         "words": [
+          [
+            "doble sentido",
+            "double meaning"
+          ],
           [
             "banco",
             "bank / bench"
@@ -10902,6 +13892,66 @@
           [
             "soler",
             "to usually do"
+          ],
+          [
+            "poner",
+            "to put"
+          ],
+          [
+            "tomar",
+            "to take / drink"
+          ],
+          [
+            "dejar",
+            "to leave / let"
+          ],
+          [
+            "quedar",
+            "to remain / arrange to meet"
+          ],
+          [
+            "encontrar",
+            "to find"
+          ],
+          [
+            "conseguir",
+            "to obtain / manage to"
+          ],
+          [
+            "usar",
+            "to use"
+          ],
+          [
+            "esperar",
+            "to wait / hope"
+          ],
+          [
+            "ayudar",
+            "to help"
+          ],
+          [
+            "faltar",
+            "to be missing / lack"
+          ],
+          [
+            "buscar",
+            "to look for"
+          ],
+          [
+            "tratar",
+            "to try / treat"
+          ],
+          [
+            "costar",
+            "to cost"
+          ],
+          [
+            "valer",
+            "to be worth"
+          ],
+          [
+            "sobrar",
+            "to be left over"
           ]
         ]
       },
@@ -11000,6 +14050,30 @@
           [
             "alcanzar",
             "to reach"
+          ],
+          [
+            "caer",
+            "to fall"
+          ],
+          [
+            "caerse",
+            "to fall down"
+          ],
+          [
+            "sacar",
+            "to take out"
+          ],
+          [
+            "meter",
+            "to put in"
+          ],
+          [
+            "recoger",
+            "to pick up"
+          ],
+          [
+            "quedarse",
+            "to stay"
           ]
         ]
       },
@@ -11106,6 +14180,26 @@
           [
             "anunciar",
             "to announce"
+          ],
+          [
+            "repetir",
+            "to repeat"
+          ],
+          [
+            "mostrar",
+            "to show"
+          ],
+          [
+            "enviar",
+            "to send"
+          ],
+          [
+            "mandar",
+            "to send / command"
+          ],
+          [
+            "recomendar",
+            "to recommend"
           ]
         ]
       },
@@ -11144,6 +14238,22 @@
           [
             "decidir",
             "to decide"
+          ],
+          [
+            "elegir",
+            "to choose"
+          ],
+          [
+            "preferir",
+            "to prefer"
+          ],
+          [
+            "estudiar",
+            "to study"
+          ],
+          [
+            "enseñar",
+            "to teach"
           ]
         ]
       },
@@ -11182,6 +14292,26 @@
           [
             "desear",
             "to desire"
+          ],
+          [
+            "encantar",
+            "to love / delight"
+          ],
+          [
+            "molestar",
+            "to bother"
+          ],
+          [
+            "preocupar",
+            "to worry"
+          ],
+          [
+            "importar",
+            "to matter"
+          ],
+          [
+            "apetecer",
+            "to feel like"
           ]
         ]
       },
@@ -11220,6 +14350,62 @@
           [
             "limpiar",
             "to clean"
+          ],
+          [
+            "levantarse",
+            "to get up"
+          ],
+          [
+            "acostarse",
+            "to go to bed"
+          ],
+          [
+            "sentarse",
+            "to sit down"
+          ],
+          [
+            "dormirse",
+            "to fall asleep"
+          ],
+          [
+            "bañarse",
+            "to bathe"
+          ],
+          [
+            "lavar",
+            "to wash"
+          ],
+          [
+            "lavarse",
+            "to wash oneself"
+          ],
+          [
+            "cepillarse",
+            "to brush oneself"
+          ],
+          [
+            "desayunar",
+            "to have breakfast"
+          ],
+          [
+            "almorzar",
+            "to have lunch"
+          ],
+          [
+            "cenar",
+            "to have dinner"
+          ],
+          [
+            "preparar",
+            "to prepare"
+          ],
+          [
+            "servir",
+            "to serve"
+          ],
+          [
+            "descansar",
+            "to rest"
           ]
         ]
       },
@@ -11258,6 +14444,26 @@
           [
             "empujar",
             "to push"
+          ],
+          [
+            "levantar",
+            "to lift"
+          ],
+          [
+            "quitar",
+            "to remove"
+          ],
+          [
+            "llenar",
+            "to fill"
+          ],
+          [
+            "vaciar",
+            "to empty"
+          ],
+          [
+            "añadir",
+            "to add"
           ]
         ]
       },
@@ -11296,6 +14502,10 @@
           [
             "parecer",
             "to seem"
+          ],
+          [
+            "probar",
+            "to taste / try"
           ]
         ]
       },
@@ -11334,6 +14544,18 @@
           [
             "ahorrar",
             "to save"
+          ],
+          [
+            "firmar",
+            "to sign"
+          ],
+          [
+            "alquilar",
+            "to rent"
+          ],
+          [
+            "reservar",
+            "to book"
           ]
         ]
       },
@@ -11372,6 +14594,18 @@
           [
             "resolver",
             "to solve"
+          ],
+          [
+            "ganar",
+            "to win / earn"
+          ],
+          [
+            "perder",
+            "to lose"
+          ],
+          [
+            "tardar",
+            "to take time"
           ]
         ]
       },
@@ -11493,6 +14727,90 @@
         "id": "c17s14",
         "title": "Verb structure categories",
         "words": [
+          [
+            "conjugación",
+            "conjugation"
+          ],
+          [
+            "verbo regular",
+            "regular verb"
+          ],
+          [
+            "verbo irregular",
+            "irregular verb"
+          ],
+          [
+            "verbo reflexivo",
+            "reflexive verb"
+          ],
+          [
+            "verbo",
+            "verb"
+          ],
+          [
+            "infinitivo",
+            "infinitive"
+          ],
+          [
+            "movimiento",
+            "movement"
+          ],
+          [
+            "comunicación",
+            "communication"
+          ],
+          [
+            "pensamiento",
+            "thought"
+          ],
+          [
+            "emoción",
+            "emotion"
+          ],
+          [
+            "relación",
+            "relationship"
+          ],
+          [
+            "actividad",
+            "activity"
+          ],
+          [
+            "acción",
+            "action"
+          ],
+          [
+            "percepción",
+            "perception"
+          ],
+          [
+            "transacción",
+            "transaction"
+          ],
+          [
+            "logro",
+            "achievement"
+          ],
+          [
+            "cambio",
+            "change"
+          ],
+          [
+            "proceso",
+            "process"
+          ],
+          [
+            "salud",
+            "health"
+          ],
+          [
+            "vida",
+            "life"
+          ],
+          [
+            "recreación",
+            "recreation"
+          ],
           [
             "hablar",
             "regular -ar example"
