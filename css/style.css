@@ -10,10 +10,15 @@ summary{list-style:none;display:flex;align-items:baseline;gap:6px}summary::-webk
 #content>h2{margin:28px 0 6px;line-height:1.3}
 
 /* Overall study completion, shown only on the homepage. */
-.home-progress{margin:14px 0 18px}
-.progress-caption{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:6px;color:#555;font-size:14px;font-variant-numeric:tabular-nums}
-.home-progress progress{display:block;width:100%;height:8px;border:0;border-radius:6px;background:#e8e8e8;accent-color:#32916c;overflow:hidden;appearance:none}
-.home-progress progress::-webkit-progress-bar{background:#e8e8e8;border-radius:6px}
+.home-progress{margin:14px 0 18px;padding:16px;border:1px solid #e3e3e3;border-radius:16px;background:#fff}
+.progress-caption{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:10px;color:#242424;font-size:15px;font-variant-numeric:tabular-nums}
+.progress-caption span:last-child{font-weight:600}
+.home-progress progress{display:block;width:100%;height:8px;border:0;border-radius:6px;background:#f0f0f0;accent-color:#32916c;overflow:hidden;appearance:none}
+.home-progress progress::-webkit-progress-bar{background:#f0f0f0;border-radius:6px}
 .home-progress progress::-webkit-progress-value{background:#32916c;border-radius:6px}
 .home-progress progress::-moz-progress-bar{background:#32916c;border-radius:6px}
 .home-progress+p{margin:0}
+
+/* A soft filled search field with a visible keyboard focus indicator. */
+#search{background:#f2f2f2;border:1px solid transparent}
+#search:focus-visible{outline:2px solid #757575;outline-offset:2px}
