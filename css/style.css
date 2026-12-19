@@ -11,8 +11,8 @@ summary{list-style:none;display:flex;align-items:baseline;gap:6px}summary::-webk
 
 /* Overall study completion, shown only on the homepage. */
 .home-progress{margin:14px 0 18px;padding:16px;border:1px solid #e3e3e3;border-radius:16px;background:#fff}
-.progress-caption{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:10px;color:#242424;font-size:15px;font-variant-numeric:tabular-nums}
-.progress-caption span:last-child{font-weight:600}
+.progress-caption{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:10px;color:#0d0d0d;font-size:16px;font-weight:400;line-height:1.45;font-variant-numeric:tabular-nums}
+.progress-caption span:last-child{font-weight:600;color:#0d0d0d}
 .home-progress progress{display:block;width:100%;height:8px;border:0;border-radius:6px;background:#f0f0f0;accent-color:#32916c;overflow:hidden;appearance:none}
 .home-progress progress::-webkit-progress-bar{background:#f0f0f0;border-radius:6px}
 .home-progress progress::-webkit-progress-value{background:#32916c;border-radius:6px}
