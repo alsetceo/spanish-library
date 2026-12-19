@@ -25,4 +25,4 @@ summary{list-style:none;display:flex;align-items:baseline;gap:6px}summary::-webk
 input:focus-visible,select:focus-visible,button:focus-visible{outline:2px solid #757575;outline-offset:2px}
 
 /* Give dropdown text and the chevron balanced breathing room. */
-select{appearance:none;padding-inline:14px 38px;background-image:linear-gradient(45deg,transparent 40%,#242424 40%,#242424 60%,transparent 60%),linear-gradient(135deg,transparent 40%,#242424 40%,#242424 60%,transparent 60%);background-position:right 20px center,right 14px center;background-size:6px 6px;background-repeat:no-repeat}
+select{appearance:none;padding-inline:9px 29px;background-image:linear-gradient(45deg,transparent 43%,#242424 43%,#242424 57%,transparent 57%),linear-gradient(135deg,transparent 43%,#242424 43%,#242424 57%,transparent 57%);background-position:right 14px center,right 10px center;background-size:4px 4px;background-repeat:no-repeat}
